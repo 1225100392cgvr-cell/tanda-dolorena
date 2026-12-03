@@ -1,0 +1,21 @@
+name: tanda_dolorena
+description: Tanda Dolorena - ahorro rotativo vecinal de Dolores Hidalgo construido con TDD.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

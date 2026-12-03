@@ -1,0 +1,4 @@
+1|test/aportacion_test.dart|lib/logica/servicio_tanda.dart
+2|test/ronda_test.dart|lib/logica/servicio_tanda.dart
+3|test/tanda_completa_test.dart|lib/logica/servicio_tanda.dart
+4|*|
