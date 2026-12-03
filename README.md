@@ -84,6 +84,21 @@ Tres vecinas completan la tanda; el orden de beneficiarios es exactamente `p1, p
 ## App corriendo en el emulador
 
 <!-- APP_INICIO -->
+Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integraci&oacute;n `integration_test/capturas_test.dart`, que recorre la app y toma una foto de cada pantalla).
+
+**La app abierta en el emulador**
+
+<img src="capturas/app/00_emulador.png" width="380">
+
+| | | |
+|:-:|:-:|:-:|
+| <img src="capturas/app/01_inicio_de_la_tanda.png" width="230"><br>Inicio de la tanda | <img src="capturas/app/02_faltan_vecinos_por_aportar.png" width="230"><br>Faltan vecinos por aportar | <img src="capturas/app/03_todos_aportaron.png" width="230"><br>Todos aportaron |
+| <img src="capturas/app/04_turno_entregado_a_ana.png" width="230"><br>Turno entregado a ana | <img src="capturas/app/05_ronda_2_turno_de_beto.png" width="230"><br>Ronda 2 turno de beto | <img src="capturas/app/06_tanda_terminada.png" width="230"><br>Tanda terminada |
+
+**La prueba de integraci&oacute;n ejecutada desde el cmd**
+
+![Prueba de integraci&oacute;n en el cmd](capturas/app/prueba_integracion_cmd.png)
+
 <!-- APP_FIN -->
 
 ---
